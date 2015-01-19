@@ -1,7 +1,9 @@
 This tutorial will show you how to create a local server to host BlocklyProp.
 
 ## Server installation (Xampp)
-First up for getting the server up and running is downloading Xampp. Xampp is free software that installs an apache web server, a php compiler, a number of other random things you will not need, and mysql. To download Xampp, go to [this](https://www.apachefriends.org/index.html) link. Follow all of the installation instructions.
+First up for getting the server up and running is downloading Xampp. Xampp is free software that installs an apache web server, a php compiler, a number of other random things 
+
+you will not need, and mysql. To download Xampp, go to [this](https://www.apachefriends.org/index.html) link. Follow all of the installation instructions.
 
 ## Running Xampp
 First, find the manager application and run it. When you see the manager, it will first look like this:
