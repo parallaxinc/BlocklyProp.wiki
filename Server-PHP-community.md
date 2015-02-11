@@ -21,6 +21,7 @@ To configure the database, you first must create a database. To do this, look on
 ## Load database schema
 After configuring the database, you must import the schema for BlocklyProp. This will setup the database for you. To do this, locate your database and click on the "import" tab. Attached to this page is a document that holds the script you need to import. Simply save this file to your computer, and upload the document to that page and click "Go". If this worked, your database should appear a little different in the left navigation panel just like in the picture below.
 ---PICTURE HERE---
+File: https://www.dropbox.com/s/37faf1qiztr7li7/blockly%20no%20data.sql?dl=0
 
 ## Configure database connection in php
 To configure the database connection in the php connection, navigate to the folder that holds the source code for BlocklyProp. Once there, go to the following location: "php/Config/". You should see a file that is named "database.php.default". You need to copy this file, paste it in this same folder, and change the name to "database.php". After this you need to edit this file. You can use whatever editor you like, but I prefer Xcode since I am on a MAC. In this file, you need to change the following fields ( only the ones that have the all-caps words in them ):
